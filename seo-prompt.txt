@@ -1,0 +1,6 @@
+Meta Title: "[اسم النموذج] — نماذجك | نماذج عربية جاهزة للنسخ"
+Meta Description: "نموذج [اسم النموذج] جاهز للنسخ بصيغة رسمية ومبسطة. انسخ عدّل وطبّق فورًا — نماذج عربية من نماذجك."
+
+Suggested Keywords: نماذج, نماذج عربية, نموذج جاهز, [اسم النموذج], صيغة رسمية, تحميل نماذج
+
+Example usage: Replace [اسم النموذج] with "شكوى رسمية" or "طلب وظيفة" and use as `<title>` and `<meta name=description>` for better SEO.
